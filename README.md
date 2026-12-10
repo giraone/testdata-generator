@@ -10,7 +10,7 @@ But this not a realistic scenario. There are certainly much more people named "T
 or "Thomas Müller" than "Eusebius Wichteldorf". This non-uniform distribution of names can have an impact on the measured
 performance in database queries. And having realistic names can help also in doing demos.
 
-If your are in this situation, this library can help. It generates names from weighted datafiles.
+If you are in this situation, this library can help. It generates names from weighted datafiles.
 Such a file looks like this:
 
 ```
@@ -29,7 +29,7 @@ than the name *Lamine*.
 
 See [src/main/resources/data](src/main/resources/data) folder.
 
-The library contains data files for english and german names.
+The library contains data files for English and german names.
 
 ### Sources:
 
@@ -37,7 +37,7 @@ The library contains data files for english and german names.
 - English given names (10.000 female, 6.900 male) - collected from https://www.ssa.gov/OACT/babynames/names.zip (Last collection: January 2019) 
 - German surnames (10.000) - collected from http://www.namenforschung.net/dfd (Last collection: January 2019)
 - German given names (1.000 female, 1.000 male) - source and time of collection unknown
-- German postal codes and corrsponding cities (4.500) - collected from http://api.zippopotam.us (Last collection: January 2019)
+- German postal codes and corresponding cities (4.500) - collected from http://api.zippopotam.us (Last collection: January 2019)
   For the license, see [Open database License](https://opendatacommons.org/licenses/odbl/1.0/).
 ### Build
 
